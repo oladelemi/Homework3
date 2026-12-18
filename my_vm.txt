@@ -1,0 +1,15 @@
+Filesystem                                                               Size  Used Avail Use% Mounted on
+devtmpfs                                                                 822M     0  822M   0% /dev
+tmpfs                                                                    854M     0  854M   0% /dev/shm
+tmpfs                                                                    342M   19M  324M   6% /run
+efivarfs                                                                 256K   58K  194K  23% /sys/firmware/efi/efivars
+/dev/mapper/cs_syn--2603--8001--68f0--02a0--c50b--e02a--6c37--86b5-root   13G  7.7G  5.1G  61% /
+/dev/mapper/vglab-lvdata                                                  10G  104M  9.9G   2% /appdata
+/dev/mapper/raevg-raelv                                                  8.0G   89M  7.9G   2% /srv/rae-data
+/dev/mapper/vg_data-lv_app                                               5.0G   68M  4.9G   2% /tmp/lessons
+/dev/sda2                                                                960M  639M  322M  67% /boot
+/dev/sda1                                                                599M  7.6M  592M   2% /boot/efi
+tmpfs                                                                    171M  104K  171M   1% /run/user/1000
+/dev/sr0                                                                 1.5G  1.5G     0 100% /run/media/wasiu/CentOS-Stream-9-BaseOS-x86_64
+Linux
+5.14.0-759.el9.x86_64
