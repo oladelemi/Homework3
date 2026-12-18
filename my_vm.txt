@@ -1,0 +1,24 @@
+Filesystem                                                               Size  Used Avail Use% Mounted on
+devtmpfs                                                                 821M     0  821M   0% /dev
+tmpfs                                                                    854M     0  854M   0% /dev/shm
+tmpfs                                                                    342M  8.1M  334M   3% /run
+efivarfs                                                                 256K   58K  194K  23% /sys/firmware/efi/efivars
+/dev/mapper/cs_syn--2603--8001--68f0--02a0--0000--0000--0000--16fd-root   13G  5.5G  7.4G  43% /
+/dev/sda2                                                                960M  438M  523M  46% /boot
+/dev/sda1                                                                599M  7.6M  592M   2% /boot/efi
+tmpfs                                                                    171M  108K  171M   1% /run/user/1000
+/dev/sr0                                                                 1.5G  1.5G     0 100% /run/media/kaleena/CentOS-Stream-9-BaseOS-x86_64
+NAME="CentOS Stream"
+VERSION="9"
+ID="centos"
+ID_LIKE="rhel fedora"
+VERSION_ID="9"
+PLATFORM_ID="platform:el9"
+PRETTY_NAME="CentOS Stream 9"
+ANSI_COLOR="0;31"
+LOGO="fedora-logo-icon"
+CPE_NAME="cpe:/o:centos:centos:9"
+HOME_URL="https://centos.org/"
+BUG_REPORT_URL="https://issues.redhat.com/"
+REDHAT_SUPPORT_PRODUCT="Red Hat Enterprise Linux 9"
+REDHAT_SUPPORT_PRODUCT_VERSION="CentOS Stream"
