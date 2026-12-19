@@ -1,0 +1,59 @@
+commit ae63a58b2d73ca25d92ddb026228f8c24601c2a167ab716a44a4d45e421a2645
+Author: bash <lordthebash@gmail.com>
+Date:   Fri Dec 18 17:27:39 2026 -0800
+
+    Created help file
+
+commit 450e4544fa0e1b5b47445277de3d50150af54d28e47e07a118720e0120f0a8c7
+Author: bash <lordthebash@gmail.com>
+Date:   Fri Dec 18 17:24:29 2026 -0800
+
+    created system details file
+
+commit a5f7deb621bd0f12170f897e6a53126f80ec7e11243e9a10fde59e3d043cd500
+Author: bash <lordthebash@gmail.com>
+Date:   Fri Dec 18 17:21:54 2026 -0800
+
+    created bash-script
+
+commit 23e4bfa6bafc694daf9955b838c0747d894611400220b467fd572e01ad4e8166
+Author: bash <lordthebash@gmail.com>
+Date:   Mon Dec 14 17:54:02 2026 -0800
+
+    Added a MR RED POEM
+
+commit e56bde129c07bd5fdd04cdae24aea8c96169acc9bf31b0c095dd754b517df97c
+Author: bash <lordthebash@gmail.com>
+Date:   Mon Dec 14 17:49:42 2026 -0800
+
+    first commit on red
+
+commit ff64e7efccbdd21caa9d60a8dc7ce2d5a6c499349788bf7842d58724b291aae2
+Author: Bash Oladelemi <39451564+oladelemi@users.noreply.github.com>
+Date:   Mon Dec 14 17:27:19 2026 -0800
+
+    Add assignment details to README
+
+commit acb3f62efaed73bda5a4d2dff7e6684e5c7b0dadc9361fb0b0b713fb3337855e
+Author: bash <lordthebash@gmail.com>
+Date:   Mon Dec 14 17:22:48 2026 -0800
+
+    added student directory and submission
+
+commit cc69a201e1bacadb1de74e667b247e301fb3812e7f61ef91b4fdcf1c7c7edd0c
+Author: bash <lordthebash@gmail.com>
+Date:   Mon Dec 14 17:20:26 2026 -0800
+
+    Added student directory and updated README
+
+commit 116a5d8762a040d93efa55bcb221a9c993a97f7dea41549b6747ab5500a40771
+Author: bash <lordthebash@gmail.com>
+Date:   Mon Dec 14 17:06:06 2026 -0800
+
+    First update to README.md file
+
+commit 6ff5135d2f3b6d4d5e99f8223c6b29ab68ea567ec0046ff657e3e837dcb4c57f
+Author: Bash Oladelemi <39451564+oladelemi@users.noreply.github.com>
+Date:   Mon Dec 14 17:00:18 2026 -0800
+
+    Initial commit
