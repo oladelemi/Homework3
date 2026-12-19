@@ -1,0 +1,10 @@
+Filesystem                                                               Size  Used Avail Use% Mounted on
+devtmpfs                                                                 831M     0  831M   0% /dev
+tmpfs                                                                    854M     0  854M   0% /dev/shm
+tmpfs                                                                    342M   11M  332M   4% /run
+efivarfs                                                                 256K   58K  194K  23% /sys/firmware/efi/efivars
+/dev/mapper/cs_syn--2603--8001--68f0--02a0--2061--2b74--f03b--2ba1-root   13G  1.9G   11G  15% /
+/dev/sda2                                                                960M  249M  712M  26% /boot
+/dev/sda1                                                                599M  7.6M  592M   2% /boot/efi
+tmpfs                                                                    171M     0  171M   0% /run/user/1000
+Linux
