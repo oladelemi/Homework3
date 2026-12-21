@@ -1,0 +1,12 @@
+Filesystem                                                               Size  Used Avail Use% Mounted on
+devtmpfs                                                                 831M     0  831M   0% /dev
+tmpfs                                                                    854M     0  854M   0% /dev/shm
+tmpfs                                                                    342M   23M  319M   7% /run
+efivarfs                                                                 256K   58K  194K  23% /sys/firmware/efi/efivars
+/dev/mapper/cs_syn--2603--8001--68f0--02a0--c1ca--bfc7--9a1b--e693-root   13G  1.9G   11G  15% /
+/dev/sda2                                                                960M  248M  713M  26% /boot
+/dev/sda1                                                                599M  7.6M  592M   2% /boot/efi
+/dev/mapper/raevg-raelv                                                   20G  175M   20G   1% /opt/folder1
+/dev/mapper/vg_exam-lv_data                                              9.3G   99M  9.2G   2% /examdata
+tmpfs                                                                    171M     0  171M   0% /run/user/1000
+5.14.0-745.el9.x86_64
